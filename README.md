@@ -1,4 +1,4 @@
-# AI-Powered Study Buddy 🎓⚡
+# AI-Powered Study Wizard 🎓⚡
 
 A full-stack MERN application that leverages Groq AI (Llama 3.3 70B) to help students study smarter. Features include an AI Topic Explainer, Note Summarizer, Quiz Generator, and 3D Flashcard Generator.
 
